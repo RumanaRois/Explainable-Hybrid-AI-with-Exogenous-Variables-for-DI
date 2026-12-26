@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Explainable Hybrid AI with Exogenous Variables for Three-hourly Discomfort Index Forecasting in a Dense Tropical City: analysis code"
+authors:
+  - family-names: Kowbi
+    given-names: Rawfun Nahin
+    orcid: "https://orcid.org/0009-0009-6143-6469"
+  - family-names: Khan
+    given-names: Mohammad Mahboob Hussain
+    orcid: "https://orcid.org/0009-0004-2889-1703"
+  - family-names: Rois
+    given-names: Rumana
+    orcid: "https://orcid.org/0000-0002-0751-7104"
+version: 2.0.0
+date-released: 2026-12-19
+license: MIT
+repository-code: "https://github.com/RumanaRois/Explainable-Hybrid-AI-with-Exogenous-Variables-for-DI"
